@@ -52,43 +52,9 @@ python chat_system.py
 
 <hr>
 
-<h2>🖥️ Sample Output</h2>
-
-<pre>
-Welcome to the Chat System
-Enter your name: Aditi
-Enter chatroom name: Python Lovers
-
-1. Join Chatroom
-2. Send Message
-3. View Chat History
-4. Leave Chatroom
-5. Exit
-
-Aditi joined 'Python Lovers'
-Aditi: Hello everyone!
-</pre>
-
-<hr>
-
 <h2>🎯 Learning Outcome</h2>
 <p>
 This project helps beginners understand how Object-Oriented Programming can be used to design
 real-world applications in Python using clean and structured code.
 </p>
 
-<hr>
-
-<h2>📌 Author</h2>
-<p>
-<b>Name:</b> Your Name Here <br>
-<b>Course:</b> Python / OOP <br>
-<b>Purpose:</b> Academic Project / Practice
-</p>
-
-<hr>
-
-<h2>📜 License</h2>
-<p>
-This project is for educational purposes only.
-</p>
